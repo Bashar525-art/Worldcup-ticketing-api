@@ -1,12 +1,18 @@
 {
   "name": "worldcup-ticketing-api",
   "scripts": {
-    "dev": "bun run --hot src/index.ts"
+    "dev": "bun run --hot src/index.ts",
+    "seed": "bun run src/infrastructure/database/seed.ts"
   },
   "dependencies": {
-    "hono": "^4.12.3"
+    "hono": "^4.12.3",
+    "mysql2": "^3.20.0",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^0.3.28",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@types/bun": "latest"
   }
+  
 }
